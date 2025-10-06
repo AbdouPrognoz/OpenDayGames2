@@ -15,7 +15,7 @@ export default function MemoryGamePage () {
 
   return (
     <>
-      <MemoryGame images={data} />
+      <MemoryGame  />
     </>
   )
 }
