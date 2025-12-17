@@ -100,7 +100,7 @@ export default function MemoryGame() {
   return (
     <div className="memory-game-container">
       <div className="memory-game-header">
-        <h2>ETIC x POKEMON</h2>
+        <h2>UPGRADERZ x POKEMON</h2>
 
         <div className="difficulty-selector">
           <p>Number of pairs :</p>

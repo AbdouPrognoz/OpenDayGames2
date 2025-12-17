@@ -1,14 +1,14 @@
 {
-  "name": "etic-pokemon-memory-game",
+  "name": "upgraderz-pokemon-memory-game",
   "private": false,
   "version": "1.0.0",
-  "description": "Pokemon Memory Card Game for ETIC Club events",
+  "description": "Pokemon Memory Card Game for UPgraderz Club events",
   "repository": {
     "type": "git",
-    "url": "https://github.com/ETIC-Club/Pokemon-MemoryCards.git"
+    "url": "https://github.com/UPgraderz-Club/Pokemon-MemoryCards.git"
   },
-  "keywords": ["pokemon", "memory-game", "react", "etic-club"],
-  "author": "ETIC Club",
+  "keywords": ["pokemon", "memory-game", "react", "upgraderz-club"],
+  "author": "UPgraderz Club",
   "type": "module",
   "scripts": {
     "dev": "vite",

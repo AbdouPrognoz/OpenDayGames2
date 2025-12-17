@@ -81,7 +81,7 @@
   filter: drop-shadow(0 0 10px #ffcb05);
 }
 
-/* Main container with ETIC background */
+/* Main container with UPgraderz background */
 .memory-game-container {
   display: flex;
   flex-direction: column;
@@ -93,7 +93,7 @@
   max-width: 100%;
   padding: 20px;
   background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
-    url('http://localhost:5173/etic-welcome-day.jpg'); /* Changed path to /etic-welcome-day.jpg */
+    url('http://localhost:5173/upgraderz-welcome-day.jpg'); /* Changed path to /upgraderz-welcome-day.jpg */
   background-size: cover;
   background-position: center;
   background-attachment: fixed;
